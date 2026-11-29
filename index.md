@@ -29,13 +29,13 @@ As I researched this topic, I found out that there are commercially available to
 
 #### **Teachable Machine** uses machine learning to come up with solutions to an arbitrary problem by using a supervised learning environment to identify certain characteristics of images or sounds that are similar between the various classes of categorized files you provide to it as an input.
 
-** Application of Teachable Machine:** I used images of some products we are producing on a manufacturing line and wanted to see if the machine could detect whether it produced a good tray or a bad tray.
+**Application of Teachable Machine:** I used images of some products we are producing on a manufacturing line and wanted to see if the machine could detect whether it produced a good tray or a bad tray.
 
-** Problem trying to solve:** If bad trays are intermixed with good trays, when they are combined together, the whole batch of product could become bad product.  By placing a camera and Machine Learning in conjunction with a reject mechanism, you could prevent the bad trays from intermingling with the rest of the good product.  By identifying the problem at the source, you can isolate the defect and minimize the overall impact.
+**Problem trying to solve:** If bad trays are intermixed with good trays, when they are combined together, the whole batch of product could become bad product.  By placing a camera and Machine Learning in conjunction with a reject mechanism, you could prevent the bad trays from intermingling with the rest of the good product.  By identifying the problem at the source, you can isolate the defect and minimize the overall impact.
 
-** Why I chose this application:** It would be impractical to have an operator inspect each tray and manually toggle a reject.  This would be costly and prone to error if you can automate the process with Machine Learning you would produce a better-quality product, with fewer rejects, which would be a win for our consumers.
+**Why I chose this application:** It would be impractical to have an operator inspect each tray and manually toggle a reject.  This would be costly and prone to error if you can automate the process with Machine Learning you would produce a better-quality product, with fewer rejects, which would be a win for our consumers.
 
-** Machine Learning Model:** https://teachablemachine.withgoogle.com/models/wzvPCJK7_/
+**Machine Learning Model:** https://teachablemachine.withgoogle.com/models/wzvPCJK7_/
 
 
 
