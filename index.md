@@ -14,7 +14,7 @@
 
 ### Machine Learning Research
 
-#### **Explain AT Least Two of the seven steps of Machine Learning as you would explain to a friend that knows nothing about Machine Learning.**
+#### **Explain at Least Two of the seven steps of Machine Learning as you would explain to a friend that knows nothing about Machine Learning.**
 ##### **Evaluation:** Using a smaller sample of your original dataset that is outside of the initial group and running it through your model to see how it responds. It's important to use a separate group of data because the original data was used to make the algorithm, and you want to understand how it would operate in the real world. Same prinicples of making sure the data in the dataset is randomized as well will ensure the model doesn't have a pattern built into it that was unintended.
 
 Prediction:  Is how good your model is at delivering its intended results.  This should depend on the situation: a normal model that gets the answer right 80% of the time should be considered good, but a model built to assess medical conditions should have a higher level of accuracy.
@@ -22,3 +22,20 @@ Prediction:  Is how good your model is at delivering its intended results.  This
 ##### **What application of Machine Learning did you discover while researching?** As I was researching this topic, I thought of the repetitive tasks we do every day in our manufacturing facilities.  One area interested me the most we have several individuals that review our paper records of our manufacturing batches to ensure they comply with good documentation practices.  At one of our facilities, we have an extremely high rate of documentation errors because they are newer to the process of filling out these records.  I believe why we have these errors is that the time between recording Information and getting feedback is too long, and I thought machine learning could help to give them real-time feedback on the documents itself.
 
 As I researched this topic, I found out that there are commercially available tools on the market to do this.  As companies have looked to deploy them, they have had to find the right ethical boundaries around how far to take them to ensure they stay in compliance with regulatory laws.  This review process couldn't be completely automated but probably could be a great first step prior to a human reviewing them, as we would be looking for something higher than an 80% success rate.
+
+## Assignment 3
+
+### Machine Learning Model
+
+#### **Teachable Machine** uses machine learning to come up with solutions to an arbitrary problem by using a supervised learning environment to identify certain characteristics of images or sounds that are similar between the various classes of categorized files you provide to it as an input.
+
+** Application of Teachable Machine:** I used images of some products we are producing on a manufacturing line and wanted to see if the machine could detect whether it produced a good tray or a bad tray.
+
+** Problem trying to solve:** If bad trays are intermixed with good trays, when they are combined together, the whole batch of product could become bad product.  By placing a camera and Machine Learning in conjunction with a reject mechanism, you could prevent the bad trays from intermingling with the rest of the good product.  By identifying the problem at the source, you can isolate the defect and minimize the overall impact.
+
+** Why I chose this application:** It would be impractical to have an operator inspect each tray and manually toggle a reject.  This would be costly and prone to error if you can automate the process with Machine Learning you would produce a better-quality product, with fewer rejects, which would be a win for our consumers.
+
+** Machine Learning Model:** https://teachablemachine.withgoogle.com/models/wzvPCJK7_/
+
+
+
