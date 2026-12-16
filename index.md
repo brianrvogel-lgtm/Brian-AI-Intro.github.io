@@ -33,9 +33,21 @@ As I researched this topic, I found out that there are commercially available to
 
 **Problem trying to solve:** If bad trays are intermixed with good trays, when they are combined together, the whole batch of product could become bad product.  By placing a camera and Machine Learning in conjunction with a reject mechanism, you could prevent the bad trays from intermingling with the rest of the good product.  By identifying the problem at the source, you can isolate the defect and minimize the overall impact.
 
-**Why I chose this application:** It would be impractical to have an operator inspect each tray and manually toggle a reject.  This would be costly and prone to error if you can automate the process with Machine Learning you would produce a better-quality product, with fewer rejects, which would be a win for our consumers.
+**Why I chose this application:** It would be impractical to have an operator inspect each tray and manually toggle a reject.  This would be costly and prone to error if you can automate the process with Machine Learning, you would produce a better-quality product, with fewer rejects, which would be a win for our consumers.
 
 **Machine Learning Model:** https://teachablemachine.withgoogle.com/models/wzvPCJK7_/
+
+## Assignment 5
+
+### Natural Learning Processing
+
+#### **Choose a classic novel, download it, and upload it into an LLM and interact with it** I chose the King James Bible and uploaded it into Copilot.  I did this because I wanted to challenge it to summary a large document and understand how quickly it could do it.  It turns out really quickly, but when I challenged it more, it admitted to using source material outside what I provided.  When I asked it to summarize just based on the source document, it did that quickly as well, but I am a little skeptical that it did it just based on the source material.
+
+** How I interacted with the LLM** After I got a summary, I asked it to compare and contrast modern-day Christianity to the beliefs, customs, and practices found in the document.  It did a good job of drawing the line between the differences and did a nice job of being objective about those differences, which could be a challenge for most humans.  After that, I asked it to put the document into historical context because I was curious how much when the document was written influenced the book.  It turns out a fair amount, which I imagined to be the case even if it's a list of stories handed down from the beginning of time; you have to imagine that when the document was finally written, those writers incorporated things that were relevant to them at the time.  Lastly, I asked it, if it had to write a modern-day "testament" what some themes would be and how it could connect it back to the Old and New Testament.  It did a great job of capturing modern issues and position shifts and I was surprised how little modern day Christianity positions were not incorporated in the outline of this new chapter.
+
+**Limitations** I find it very hard to distinguish between material you provide and other material the LLM may have access to.  If you aren't specific in the questions you ask, it's very likely you will get a mixture of both.  The reference if asked for are helpful it's a good way of giving you confidence on how it arrived at its conclusion.
+
+**Patterns and Observations** The output was provided in outline form, with a lot of bullets, tables, and references.  I think the references are interesting and believe it's something we are looking for today because there is a level of skepticism about the output it is providing.  I imagine over time this will evolve. Will we get more confidence and not require the references, or less either way? Time will tell.
 
 
 
