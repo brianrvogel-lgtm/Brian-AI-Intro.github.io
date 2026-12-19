@@ -53,5 +53,21 @@ I find it very hard to distinguish between material you provide and other materi
 **Patterns and Observations**
 The output was provided in outline form, with a lot of bullets, tables, and references.  I think the references are interesting and believe it's something we are looking for today because there is a level of skepticism about the output it is providing.  I imagine over time this will evolve. Will we get more confidence and not require the references, or less either way? Time will tell.
 
+##Assignment 6
+
+### Survival of the Best Fit
+
+#### **Motivating Factors for implementation of Machine Learning in the hiring screening process**
+During the game, a sense of urgency was created by the investors who wanted to see results fast; the scale of the company was shifting from a small 3-person team to a medium-sized company with this large investment from an outside group.  To deliver on commitments to investors, they needed to add additional resources quickly and scale their business. I have been in this situation multiple times in manufacturing. The business requirement doesn't change regardless of whether you have people, and finding the right balance between hiring quickly and ensuring you build the right team is critical.
+
+#### **"Good" situations within the game**
+Leveraging Machine Learning saved the recruiter time; it converted their resume into objective, measurable metrics like relevant work experience, schooling, and motivation. The results were tailored to the hiring manager through a process of reviewing what they have said "Yes" and "No" to in the past and evaluating the candidates against that scoring.  The ML model also used a larger dataset from a reputable and successful organization to augment the data, giving some credibility to the model.
+
+#### **"Bad" situation within the game**
+No one at the organization seemed to understand how the LM model worked.  They were happy with the results, time to fill, but were not monitoring unintended consequences, and qualified candidates were getting rejected.  This created risk for the organization because they unknowingly added bias to the process and opened them up to litigation.  Bias was created through the hiring manager's initial screening and the external dataset they assumed was good based on the organization's success.  Ensuring you have balanced KPI's and you continue to monitor the results can help mitigate some of the risk exposed in this example.
+
+#### **Do Different**
+I think it's dangerous to assume that just because this model worked at a different organization, it is right for you.  Having a strong understanding on how it was built will allow you to assess if it is trained the right way to fit your Business need.  I would think a model that leveraged a large organization's dataset is very different from the organization that we were hiring for in the game.  A start-up has very different needs than a more mature company.  Having a strong, balanced KPI will help flesh out and tune the model as well.  This game largely focused on speed to fill and bypassed other metrics like retention, employee success, and engagement that could more holistically assess the candidates.  To make sure the model continues to evolve and is not a set-and-forget tool, building in a process of continuous review will help the tool become more successful and minimize risk of unintended consequences. A deeper understanding of how the model works and the process of building the model will allow leaders to better challenge it upfront and defend it on the backend when it fails.
+
 
 
