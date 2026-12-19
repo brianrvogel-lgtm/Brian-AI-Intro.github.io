@@ -53,7 +53,7 @@ I find it very hard to distinguish between material you provide and other materi
 **Patterns and Observations**
 The output was provided in outline form, with a lot of bullets, tables, and references.  I think the references are interesting and believe it's something we are looking for today because there is a level of skepticism about the output it is providing.  I imagine over time this will evolve. Will we get more confidence and not require the references, or less either way? Time will tell.
 
-##Assignment 6
+## Assignment 6
 
 ### Survival of the Best Fit
 
